@@ -21,3 +21,14 @@
 [data-theme="dark"] #page-header::before {
   background: transparent !important;
 }
+/* 白天模式：文章卡片和个人资料卡片半透明 */
+#recent-posts .recent-post-item,
+#aside-content .card-info {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* 夜间模式：文章卡片和个人资料卡片半透明 */
+[data-theme="dark"] #recent-posts .recent-post-item,
+[data-theme="dark"] #aside-content .card-info {
+  background: rgba(25, 25, 25, 0.5);
+}
