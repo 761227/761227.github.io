@@ -30,5 +30,5 @@
 /* 夜间模式：文章卡片和个人资料卡片半透明 */
 [data-theme="dark"] #recent-posts .recent-post-item,
 [data-theme="dark"] #aside-content .card-info {
-  background: rgba(25, 25, 25, 0.5);
+  background: rgba(0, 0, 0, 0.3);
 }
